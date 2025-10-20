@@ -1,0 +1,313 @@
+body {
+  font-family: sans-serif;
+  background-color: #6d6d6d;
+  color: #ffffff;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header {
+  background: #2b2b2b;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+button {
+  margin-left: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #444;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.lingua-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  padding: 2rem;
+  padding-bottom: 60vh;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 25% 30%, #2a3038 0%, transparent 60%),
+    radial-gradient(circle at 75% 70%, #36414c 0%, transparent 50%),
+    radial-gradient(circle at 50% 100%, #0b0d10 0%, transparent 60%),
+    linear-gradient(120deg, #4b5560, #262a33);
+
+  background-blend-mode: overlay, lighten;
+  background-size: 200% 200%;
+  animation: layerShift 150s ease-in-out infinite;
+  box-shadow: 0 0 40px rgba(0,0,0,0.2);
+}
+@keyframes layerShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.entry {
+  padding: 6px 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.entry.voiced {
+  background: rgba(120, 180, 255, 0.1);
+  border: 1px solid rgba(120, 180, 255, 0.3);
+}
+
+.entry.unvoiced {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.entry.unvoiced:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #a9d8ff;
+}
+
+.entry-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.word-block {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.audio-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.audio-bar {
+  position: relative;
+  width: 150px;
+  height: 6px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 3px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.playBtn {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #aef0ff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 3px 6px;
+  transition: 0.2s ease;
+}
+
+.playBtn:hover {
+  background: rgba(120,180,255,0.1);
+}
+
+.waveform {
+  display: block;
+  opacity: 0;
+  height: 40px;
+  width: 200px;
+  margin: 4px auto 0;
+  transition: opacity 0.4s ease;
+  visibility: hidden;
+}
+
+.waveform.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* === Category Tabs === */
+.category-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #cbd5e1;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.95rem;
+}
+
+.tab-btn:hover {
+  background: rgba(255,255,255,0.1);
+  color: #aef0ff;
+  border-color: rgba(120,180,255,0.3);
+}
+
+.tab-btn.active {
+  background: rgba(120,180,255,0.15);
+  color: #aef0ff;
+  border-color: rgba(120,180,255,0.4);
+  box-shadow: 0 0 10px rgba(120,180,255,0.1);
+}
+
+
+.audio-bar .progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg,#00bfff,#aef0ff);
+  transition: width 0.05s linear;
+}
+
+.deleteAudioBtn {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #ffb3b3;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 2px 6px;
+  transition: 0.2s ease;
+}
+
+.recording-active {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { background-color: rgba(255,0,0,0.4); }
+  50% { background-color: rgba(255,0,0,0.8); }
+  100% { background-color: rgba(255,0,0,0.4); }
+}
+
+/* ---------- Pagination Controls ---------- */
+.pagination-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding: 0.5rem;
+  font-size: 1rem;
+  color: #e0f7ff;
+  user-select: none;
+  position: sticky;
+  bottom: 0;
+  background: rgba(20, 20, 20, 0.9);
+  backdrop-filter: blur(4px);
+}
+
+.pagination-controls button {
+  background: linear-gradient(180deg, #2e2e2e, #1b1b1b);
+  color: #aef0ff;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+
+.pagination-controls button:hover:not(:disabled) {
+  background: linear-gradient(180deg, #3a3a3a, #2a2a2a);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.pagination-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-controls span {
+  opacity: 0.8;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+}
+
+
+.concept-card {
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  background: rgba(255,255,255,0.03);
+
+  display: flex;
+  flex-wrap: wrap;          /* allows line wrapping */
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.concept-meaning {
+  flex: 0 0 160px;          /* fixed width for the meaning column */
+  font-style: italic;
+  color: #aef0ff;
+  font-weight: 500;
+  border-right: 1px solid rgba(255,255,255,0.1);
+  padding-right: 8px;
+}
+
+.concept-forms {
+  flex: 1 1 auto;
+  display: flex;
+  flex-wrap: wrap;          /* key line: wraps words to new row */
+  gap: 8px;
+  padding-left: 8px;
+}
+
+.form-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 6px;
+  padding: 6px 10px;
+  text-align: center;
+  min-width: 120px;
+  transition: background 0.2s ease;
+}
+
+
+#importUI {
+  margin-bottom: 15px;
+}
+
+.import-btn {
+  display: inline-block;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #cbd5e1;
+  transition: all 0.2s ease;
+}
+
+.import-btn:hover {
+  background: rgba(255,255,255,0.1);
+  color: #aef0ff;
+}
+

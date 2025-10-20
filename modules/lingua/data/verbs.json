@@ -1,0 +1,320 @@
+{
+  "concepts": [
+    {
+      "id": "0001",
+      "meaning": "run",
+      "forms": {
+        "english": { "word": "run", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "correr", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "italian": { "word": "correre", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0002",
+      "meaning": "walk",
+      "forms": {
+        "english": { "word": "walk", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "caminar", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "italian": { "word": "camminare", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0003",
+      "meaning": "speak",
+      "forms": {
+        "english": { "word": "speak", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "spanish": { "word": "hablar", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "italian": { "word": "parlare", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0004",
+      "meaning": "listen",
+      "forms": {
+        "english": { "word": "listen", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "escuchar", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "italian": { "word": "ascoltare", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0005",
+      "meaning": "eat",
+      "forms": {
+        "english": { "word": "eat", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "spanish": { "word": "comer", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "italian": { "word": "mangiare", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0006",
+      "meaning": "drink",
+      "forms": {
+        "english": { "word": "drink", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "spanish": { "word": "beber", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "italian": { "word": "bere", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0007",
+      "meaning": "sleep",
+      "forms": {
+        "english": { "word": "sleep", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "dormir", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "italian": { "word": "dormire", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0008",
+      "meaning": "read",
+      "forms": {
+        "english": { "word": "read", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "spanish": { "word": "leer", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "italian": { "word": "leggere", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0009",
+      "meaning": "write",
+      "forms": {
+        "english": { "word": "write", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "spanish": { "word": "escribir", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "italian": { "word": "scrivere", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0010",
+      "meaning": "learn",
+      "forms": {
+        "english": { "word": "learn", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.6, "lastPracticed": null },
+        "spanish": { "word": "aprender", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "italian": { "word": "imparare", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0011",
+      "meaning": "teach",
+      "forms": {
+        "english": { "word": "teach", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "spanish": { "word": "enseñar", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "italian": { "word": "insegnare", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0012",
+      "meaning": "open",
+      "forms": {
+        "english": { "word": "open", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "spanish": { "word": "abrir", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "italian": { "word": "aprire", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0013",
+      "meaning": "close",
+      "forms": {
+        "english": { "word": "close", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "spanish": { "word": "cerrar", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "italian": { "word": "chiudere", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0014",
+      "meaning": "see",
+      "forms": {
+        "english": { "word": "see", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.6, "lastPracticed": null },
+        "spanish": { "word": "ver", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "italian": { "word": "vedere", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0015",
+      "meaning": "hear",
+      "forms": {
+        "english": { "word": "hear", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "oír", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "italian": { "word": "sentire", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0016",
+      "meaning": "touch",
+      "forms": {
+        "english": { "word": "touch", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "tocar", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "italian": { "word": "toccare", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0017",
+      "meaning": "smell",
+      "forms": {
+        "english": { "word": "smell", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "spanish": { "word": "oler", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "italian": { "word": "annusare", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0018",
+      "meaning": "love",
+      "forms": {
+        "english": { "word": "love", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.7, "lastPracticed": null },
+        "spanish": { "word": "amar", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.6, "lastPracticed": null },
+        "italian": { "word": "amare", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.6, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0019",
+      "meaning": "hate",
+      "forms": {
+        "english": { "word": "hate", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "spanish": { "word": "odiar", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "italian": { "word": "odiare", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0020",
+      "meaning": "believe",
+      "forms": {
+        "english": { "word": "believe", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "spanish": { "word": "creer", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "italian": { "word": "credere", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0021",
+      "meaning": "know",
+      "forms": {
+        "english": { "word": "know", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "spanish": { "word": "saber", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "italian": { "word": "sapere", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0022",
+      "meaning": "think",
+      "forms": {
+        "english": { "word": "think", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.6, "lastPracticed": null },
+        "spanish": { "word": "pensar", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.6, "lastPracticed": null },
+        "italian": { "word": "pensare", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.6, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0023",
+      "meaning": "understand",
+      "forms": {
+        "english": { "word": "understand", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "spanish": { "word": "entender", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "italian": { "word": "capire", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0024",
+      "meaning": "remember",
+      "forms": {
+        "english": { "word": "remember", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "spanish": { "word": "recordar", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "italian": { "word": "ricordare", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0025",
+      "meaning": "forget",
+      "forms": {
+        "english": { "word": "forget", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "spanish": { "word": "olvidar", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "italian": { "word": "dimenticare", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0026",
+      "meaning": "wait",
+      "forms": {
+        "english": { "word": "wait", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "esperar", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "italian": { "word": "aspettare", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0027",
+      "meaning": "help",
+      "forms": {
+        "english": { "word": "help", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "spanish": { "word": "ayudar", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "italian": { "word": "aiutare", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0028",
+      "meaning": "play",
+      "forms": {
+        "english": { "word": "play", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "spanish": { "word": "jugar", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "italian": { "word": "giocare", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0029",
+      "meaning": "work",
+      "forms": {
+        "english": { "word": "work", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "spanish": { "word": "trabajar", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null },
+        "italian": { "word": "lavorare", "weight": 5, "audio": null, "voiced": false, "familiarity": 0.5, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0030",
+      "meaning": "travel",
+      "forms": {
+        "english": { "word": "travel", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "viajar", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "italian": { "word": "viaggiare", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0031",
+      "meaning": "buy",
+      "forms": {
+        "english": { "word": "buy", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "comprar", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "italian": { "word": "comprare", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0032",
+      "meaning": "sell",
+      "forms": {
+        "english": { "word": "sell", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "vender", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "italian": { "word": "vendere", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0033",
+      "meaning": "wait",
+      "forms": {
+        "english": { "word": "wait", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "spanish": { "word": "esperar", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null },
+        "italian": { "word": "aspettare", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.3, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0034",
+      "meaning": "build",
+      "forms": {
+        "english": { "word": "build", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "spanish": { "word": "construir", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null },
+        "italian": { "word": "costruire", "weight": 4, "audio": null, "voiced": false, "familiarity": 0.4, "lastPracticed": null }
+      }
+    },
+    {
+      "id": "0035",
+      "meaning": "break",
+      "forms": {
+        "english": { "word": "break", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "spanish": { "word": "romper", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null },
+        "italian": { "word": "rompere", "weight": 3, "audio": null, "voiced": false, "familiarity": 0.2, "lastPracticed": null }
+      }
+    }
+  ]
+}
+

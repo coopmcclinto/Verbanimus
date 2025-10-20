@@ -1,0 +1,22 @@
+{
+  "concepts": [
+    {
+      "id": "0001",
+      "meaning": "red (color)",
+      "forms": {
+        "english": { "word": "red", "type": "adjective", "audio": null, "voiced": false },
+        "spanish": { "word": "rojo", "type": "adjective", "audio": null, "voiced": false },
+        "italian": { "word": "rosso", "type": "adjective", "audio": null, "voiced": false }
+      }
+    },
+    {
+      "id": "0002",
+      "meaning": "big",
+      "forms": {
+        "english": { "word": "big", "type": "adjective", "audio": null, "voiced": false },
+        "spanish": { "word": "grande", "type": "adjective", "audio": null, "voiced": false },
+        "italian": { "word": "grande", "type": "adjective", "audio": null, "voiced": false }
+      }
+    }
+  ]
+}

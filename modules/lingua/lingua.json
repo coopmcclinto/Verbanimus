@@ -1,0 +1,163 @@
+{
+  "concepts": [
+    {
+      "id": "0001",
+      "meaning": "indefinite article for singular nouns",
+      "forms": {
+        "english": {
+          "word": "a",
+          "type": "article",
+          "gender": null,
+          "example": ["a book", "a cat"],
+          "audio": null,
+          "voiced": false
+        },
+        "spanish": {
+          "word": "un",
+          "type": "article",
+          "gender": "masculine",
+          "example": ["un libro", "un gato"],
+          "audio": null,
+          "voiced": false
+        },
+        "italian": {
+          "word": "un",
+          "type": "article",
+          "gender": "masculine",
+          "example": ["un libro", "un gatto"],
+          "audio": null,
+          "voiced": false
+        }
+      }
+    },
+    {
+      "id": "0002",
+      "meaning": "book",
+      "forms": {
+        "english": {
+          "word": "book",
+          "type": "noun",
+          "gender": null,
+          "example": ["The book is red."],
+          "variants": { "plural": "books" },
+          "audio": null,
+          "voiced": false
+        },
+        "spanish": {
+          "word": "libro",
+          "type": "noun",
+          "gender": "masculine",
+          "example": ["El libro es rojo."],
+          "variants": { "plural": "libros" },
+          "audio": null,
+          "voiced": false
+        },
+        "italian": {
+          "word": "libro",
+          "type": "noun",
+          "gender": "masculine",
+          "example": ["Il libro è rosso."],
+          "variants": { "plural": "libri" },
+          "audio": null,
+          "voiced": false
+        }
+      }
+    },
+    {
+      "id": "0003",
+      "meaning": "to eat",
+      "forms": {
+        "english": {
+          "word": "eat",
+          "type": "verb",
+          "root": "eat",
+          "example": ["I eat apples."],
+          "audio": null,
+          "voiced": false
+        },
+        "spanish": {
+          "word": "comer",
+          "type": "verb",
+          "root": "comer",
+          "example": ["Yo quiero comer."],
+          "sermo_ref": "verb_regular_er",
+          "audio": null,
+          "voiced": false
+        },
+        "italian": {
+          "word": "mangiare",
+          "type": "verb",
+          "root": "mangiare",
+          "example": ["Voglio mangiare."],
+          "sermo_ref": "verb_regular_are",
+          "audio": null,
+          "voiced": false
+        }
+      }
+    },
+    {
+      "id": "0004",
+      "meaning": "dog",
+      "forms": {
+        "english": {
+          "word": "dog",
+          "type": "noun",
+          "example": ["The dog barks."],
+          "variants": { "plural": "dogs" },
+          "audio": null,
+          "voiced": false
+        },
+        "spanish": {
+          "word": "perro",
+          "type": "noun",
+          "gender": "masculine",
+          "example": ["El perro ladra."],
+          "variants": { "plural": "perros" },
+          "audio": null,
+          "voiced": false
+        },
+        "italian": {
+          "word": "cane",
+          "type": "noun",
+          "gender": "masculine",
+          "example": ["Il cane abbaia."],
+          "variants": { "plural": "cani" },
+          "audio": null,
+          "voiced": false
+        }
+      }
+    },
+    {
+      "id": "0005",
+      "meaning": "red (color)",
+      "forms": {
+        "english": {
+          "word": "red",
+          "type": "adjective",
+          "example": ["The apple is red."],
+          "audio": null,
+          "voiced": false
+        },
+        "spanish": {
+          "word": "rojo",
+          "type": "adjective",
+          "gender": "masculine",
+          "variants": { "feminine": "roja" },
+          "example": ["El coche es rojo.", "La manzana es roja."],
+          "audio": null,
+          "voiced": false
+        },
+        "italian": {
+          "word": "rosso",
+          "type": "adjective",
+          "gender": "masculine",
+          "variants": { "feminine": "rossa" },
+          "example": ["Il libro è rosso.", "La mela è rossa."],
+          "audio": null,
+          "voiced": false
+        }
+      }
+    }
+  ]
+}
+

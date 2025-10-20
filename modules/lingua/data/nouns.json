@@ -1,0 +1,229 @@
+{
+  "concepts": [
+    {
+      "id": "0001",
+      "meaning": "book",
+      "forms": {
+        "english": { "word":"book","weight":5,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "spanish": { "word":"libro","weight":5,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "italian": { "word":"libro","weight":5,"audio":null,"voiced":false,"familiarity":0.2,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0002",
+      "meaning": "dog",
+      "forms": {
+        "english": { "word":"dog","weight":4,"audio":null,"voiced":false,"familiarity":0.1,"lastPracticed":null },
+        "spanish": { "word":"perro","weight":4,"audio":null,"voiced":false,"familiarity":0.1,"lastPracticed":null },
+        "italian": { "word":"cane","weight":4,"audio":null,"voiced":false,"familiarity":0.1,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0003",
+      "meaning": "apple",
+      "forms": {
+        "english": { "word":"apple","weight":4,"audio":null,"voiced":false,"familiarity":0.0,"lastPracticed":null },
+        "spanish": { "word":"manzana","weight":4,"audio":null,"voiced":false,"familiarity":0.0,"lastPracticed":null },
+        "italian": { "word":"mela","weight":4,"audio":null,"voiced":false,"familiarity":0.0,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0004",
+      "meaning": "tree",
+      "forms": {
+        "english": { "word":"tree","weight":3,"audio":null,"voiced":false,"familiarity":0.2,"lastPracticed":null },
+        "spanish": { "word":"árbol","weight":3,"audio":null,"voiced":false,"familiarity":0.15,"lastPracticed":null },
+        "italian": { "word":"albero","weight":3,"audio":null,"voiced":false,"familiarity":0.15,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0005",
+      "meaning": "house",
+      "forms": {
+        "english": { "word":"house","weight":5,"audio":null,"voiced":false,"familiarity":0.8,"lastPracticed":null },
+        "spanish": { "word":"casa","weight":5,"audio":null,"voiced":false,"familiarity":0.75,"lastPracticed":null },
+        "italian": { "word":"casa","weight":5,"audio":null,"voiced":false,"familiarity":0.7,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0006",
+      "meaning": "water",
+      "forms": {
+        "english": { "word":"water","weight":5,"audio":null,"voiced":false,"familiarity":0.7,"lastPracticed":null },
+        "spanish": { "word":"agua","weight":5,"audio":null,"voiced":false,"familiarity":0.6,"lastPracticed":null },
+        "italian": { "word":"acqua","weight":5,"audio":null,"voiced":false,"familiarity":0.5,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0007",
+      "meaning": "sun",
+      "forms": {
+        "english": { "word":"sun","weight":3,"audio":null,"voiced":false,"familiarity":0.5,"lastPracticed":null },
+        "spanish": { "word":"sol","weight":3,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "italian": { "word":"sole","weight":3,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0008",
+      "meaning": "moon",
+      "forms": {
+        "english": { "word":"moon","weight":3,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "spanish": { "word":"luna","weight":3,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "italian": { "word":"luna","weight":3,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0009",
+      "meaning": "mountain",
+      "forms": {
+        "english": { "word":"mountain","weight":2,"audio":null,"voiced":false,"familiarity":0.2,"lastPracticed":null },
+        "spanish": { "word":"montaña","weight":2,"audio":null,"voiced":false,"familiarity":0.1,"lastPracticed":null },
+        "italian": { "word":"montagna","weight":2,"audio":null,"voiced":false,"familiarity":0.1,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0010",
+      "meaning": "river",
+      "forms": {
+        "english": { "word":"river","weight":3,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "spanish": { "word":"río","weight":3,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "italian": { "word":"fiume","weight":3,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0011",
+      "meaning": "sky",
+      "forms": {
+        "english": { "word":"sky","weight":3,"audio":null,"voiced":false,"familiarity":0.25,"lastPracticed":null },
+        "spanish": { "word":"cielo","weight":3,"audio":null,"voiced":false,"familiarity":0.25,"lastPracticed":null },
+        "italian": { "word":"cielo","weight":3,"audio":null,"voiced":false,"familiarity":0.25,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0012",
+      "meaning": "friend",
+      "forms": {
+        "english": { "word":"friend","weight":5,"audio":null,"voiced":false,"familiarity":0.6,"lastPracticed":null },
+        "spanish": { "word":"amigo","weight":5,"audio":null,"voiced":false,"familiarity":0.55,"lastPracticed":null },
+        "italian": { "word":"amico","weight":5,"audio":null,"voiced":false,"familiarity":0.5,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0013",
+      "meaning": "family",
+      "forms": {
+        "english": { "word":"family","weight":5,"audio":null,"voiced":false,"familiarity":0.6,"lastPracticed":null },
+        "spanish": { "word":"familia","weight":5,"audio":null,"voiced":false,"familiarity":0.6,"lastPracticed":null },
+        "italian": { "word":"famiglia","weight":5,"audio":null,"voiced":false,"familiarity":0.6,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0014",
+      "meaning": "car",
+      "forms": {
+        "english": { "word":"car","weight":5,"audio":null,"voiced":false,"familiarity":0.5,"lastPracticed":null },
+        "spanish": { "word":"coche","weight":5,"audio":null,"voiced":false,"familiarity":0.5,"lastPracticed":null },
+        "italian": { "word":"auto","weight":5,"audio":null,"voiced":false,"familiarity":0.5,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0015",
+      "meaning": "road",
+      "forms": {
+        "english": { "word":"road","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "spanish": { "word":"carretera","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "italian": { "word":"strada","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0016",
+      "meaning": "food",
+      "forms": {
+        "english": { "word":"food","weight":5,"audio":null,"voiced":false,"familiarity":0.6,"lastPracticed":null },
+        "spanish": { "word":"comida","weight":5,"audio":null,"voiced":false,"familiarity":0.6,"lastPracticed":null },
+        "italian": { "word":"cibo","weight":5,"audio":null,"voiced":false,"familiarity":0.6,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0017",
+      "meaning": "music",
+      "forms": {
+        "english": { "word":"music","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "spanish": { "word":"música","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "italian": { "word":"musica","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0018",
+      "meaning": "teacher",
+      "forms": {
+        "english": { "word":"teacher","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "spanish": { "word":"maestro","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "italian": { "word":"insegnante","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0019",
+      "meaning": "student",
+      "forms": {
+        "english": { "word":"student","weight":4,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "spanish": { "word":"estudiante","weight":4,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "italian": { "word":"studente","weight":4,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0020",
+      "meaning": "school",
+      "forms": {
+        "english": { "word":"school","weight":4,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "spanish": { "word":"escuela","weight":4,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "italian": { "word":"scuola","weight":4,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0021",
+      "meaning": "door",
+      "forms": {
+        "english": { "word":"door","weight":3,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "spanish": { "word":"puerta","weight":3,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "italian": { "word":"porta","weight":3,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0022",
+      "meaning": "window",
+      "forms": {
+        "english": { "word":"window","weight":3,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "spanish": { "word":"ventana","weight":3,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null },
+        "italian": { "word":"finestra","weight":3,"audio":null,"voiced":false,"familiarity":0.3,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0023",
+      "meaning": "computer",
+      "forms": {
+        "english": { "word":"computer","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "spanish": { "word":"computadora","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "italian": { "word":"computer","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0024",
+      "meaning": "phone",
+      "forms": {
+        "english": { "word":"phone","weight":4,"audio":null,"voiced":false,"familiarity":0.5,"lastPracticed":null },
+        "spanish": { "word":"teléfono","weight":4,"audio":null,"voiced":false,"familiarity":0.5,"lastPracticed":null },
+        "italian": { "word":"telefono","weight":4,"audio":null,"voiced":false,"familiarity":0.5,"lastPracticed":null }
+      }
+    },
+    {
+      "id": "0025",
+      "meaning": "heart",
+      "forms": {
+        "english": { "word":"heart","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "spanish": { "word":"corazón","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null },
+        "italian": { "word":"cuore","weight":4,"audio":null,"voiced":false,"familiarity":0.4,"lastPracticed":null }
+      }
+    }
+  ]
+}
